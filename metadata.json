@@ -1,0 +1,6 @@
+{
+  "name": "Foundry & Timber Coworking",
+  "description": "Architectural coworking space & private office booking platform with interactive time-slot selection, space gallery, and membership tiers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
